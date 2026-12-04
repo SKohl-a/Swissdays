@@ -12,3 +12,8 @@ Preview locally: `python3 -m http.server` then open http://localhost:8000.
 Deploys as-is to GitHub Pages, Netlify, Vercel or any static host.
 
 Header and footer are repeated in each page; when you change the menu, update all 8 files.
+
+## Redesign (`redesign/`)
+
+A designer's take on the same content, for comparison: open `redesign/index.html`.
+It shares `images/` with the faithful rebuild and has its own `redesign/css` and `redesign/js`.
