@@ -177,7 +177,7 @@ p { margin: 0 0 1em; }
 .page-title img { display: none; }
 .page-title h1 { color: #fff; margin: 0; }
 .page-header .lead { max-width: 760px; margin: 20px 0 0; color: rgba(232,239,233,.88); font-size: 1.15rem; }
-.page-header .container::before { content: "Midway Swiss Days \00B7  September 4\2013 5, 2026"; display: block; font-size: .8rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #f0a49c; margin-bottom: 14px; }
+.page-header .container::before { content: "Midway Swiss Days \00B7  September 3\2013 4, 2027"; display: block; font-size: .8rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #f0a49c; margin-bottom: 14px; }
 
 /* ---------- Generic content (shared with sub pages) ---------- */
 .split { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: start; }

@@ -1,0 +1,7 @@
+{
+  "cleanUrls": false,
+  "redirects": [
+    { "source": "/2026-event", "destination": "/2027-event.html", "permanent": true },
+    { "source": "/2026-event.html", "destination": "/2027-event.html", "permanent": true }
+  ]
+}
