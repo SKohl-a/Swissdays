@@ -291,3 +291,6 @@ p { margin: 0 0 1em; }
 }
 .feature.wide .link-arrow { margin-top: 4px; }
 @media (max-width: 620px) { .feature.wide .link-arrow { margin-top: auto; } }
+
+/* Keep the home page title on one line */
+.hero h1 { max-width: none; white-space: nowrap; font-size: clamp(1.75rem, 8.4vw, 4.75rem); }
