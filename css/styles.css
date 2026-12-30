@@ -278,3 +278,16 @@ p { margin: 0 0 1em; }
   .stage-card .schedule { padding: 6px 20px 14px; }
   .schedule li.highlight { margin: 0 -20px; padding: 10px 20px; }
 }
+
+/* Wide feature cards (span two columns, image beside text) */
+.feature.wide { grid-column: span 2; flex-direction: row; }
+.feature.wide img { width: 55%; aspect-ratio: auto; height: 100%; min-height: 100%; object-fit: cover; flex: none; }
+.feature.wide .feature-body { justify-content: center; padding: 32px; }
+@media (max-width: 960px) { .feature.wide img { width: 50%; } }
+@media (max-width: 620px) {
+  .feature.wide { grid-column: auto; flex-direction: column; }
+  .feature.wide img { width: 100%; aspect-ratio: 16 / 10; height: auto; }
+  .feature.wide .feature-body { padding: 22px 24px 26px; }
+}
+.feature.wide .link-arrow { margin-top: 4px; }
+@media (max-width: 620px) { .feature.wide .link-arrow { margin-top: auto; } }
