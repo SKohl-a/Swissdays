@@ -294,3 +294,8 @@ p { margin: 0 0 1em; }
 
 /* Keep the home page title on one line */
 .hero h1 { max-width: none; white-space: nowrap; font-size: clamp(1.75rem, 8.4vw, 4.75rem); }
+
+/* Bigger header logo, no box around it */
+.brand img { height: 76px; width: auto; border-radius: 0; background: none; }
+.nav-inner { min-height: 96px; }
+@media (max-width: 600px) { .brand img { height: 58px; width: auto; } .nav-inner { min-height: 76px; } }
