@@ -305,3 +305,9 @@ p { margin: 0 0 1em; }
 .hero::before { background: linear-gradient(90deg, rgba(15,12,10,.58) 0%, rgba(15,12,10,.32) 42%, rgba(15,12,10,0) 75%), linear-gradient(0deg, rgba(15,12,10,.35), transparent 45%); }
 .hero h1, .hero-date, .hero-sub { text-shadow: 0 2px 14px rgba(0,0,0,.35); }
 .video-wrap { box-shadow: var(--shadow); }
+
+/* Schedule: both days shown, no toggle */
+.day-block { margin-bottom: 56px; }
+.day-block:last-of-type { margin-bottom: 0; }
+.day-title { font-size: 1.9rem; display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
+.day-title::after { content: ""; flex: 1; height: 2px; background: var(--red); opacity: .35; }
