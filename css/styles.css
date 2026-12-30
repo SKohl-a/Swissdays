@@ -299,3 +299,9 @@ p { margin: 0 0 1em; }
 .brand img { height: 76px; width: auto; border-radius: 0; background: none; }
 .nav-inner { min-height: 96px; }
 @media (max-width: 600px) { .brand img { height: 58px; width: auto; } .nav-inner { min-height: 76px; } }
+
+/* Lighter home hero */
+.hero { background-position: center 55%; }
+.hero::before { background: linear-gradient(90deg, rgba(15,12,10,.58) 0%, rgba(15,12,10,.32) 42%, rgba(15,12,10,0) 75%), linear-gradient(0deg, rgba(15,12,10,.35), transparent 45%); }
+.hero h1, .hero-date, .hero-sub { text-shadow: 0 2px 14px rgba(0,0,0,.35); }
+.video-wrap { box-shadow: var(--shadow); }
